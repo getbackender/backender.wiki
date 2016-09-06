@@ -96,3 +96,5 @@ Now we have, in doing so, specified that when we hit http://localhost:8891/api/G
 which just happens to be a list of objects specified in , will, indeed, be returned
 
 
+
+Next >> https://github.com/getbackender/backender/wiki/Setting-Up-Proxy
