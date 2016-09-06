@@ -3,9 +3,13 @@ In the Getting Started page , we saw that we can create a settings.json file to 
 The simplest settings.json file content looks like this
 
 `{`
+
 	`"config": [{`
+
 		`"apiport": 8891`
+
 	`}]`
+
 `}`
 
 This creates a server available at port 8891 on the local host ie http://localhost:8891/
