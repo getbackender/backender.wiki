@@ -11,7 +11,11 @@ STEP 3. Provide settings : Now the last step is to create a `settings.json` file
 The simplest `settings.json` file content looks like this
 
 `{`
+
 	`"config": [{`
+
 		`"apiport": 8891`
+
 	`}]`
+
 `}`
