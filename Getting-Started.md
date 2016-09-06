@@ -19,3 +19,6 @@ The simplest `settings.json` file content looks like this
 	`}]`
 
 `}`
+
+
+Next >> https://github.com/getbackender/backender/wiki/Setting-Up-A-Simple-JSON-API-Endpoint
